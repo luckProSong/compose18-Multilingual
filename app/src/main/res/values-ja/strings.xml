@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Multilingual</string>
+    <string name="hello_message">こんにちは、世界！</string>
+    <string name="button_korean">韓国語</string>
+    <string name="button_english">英語</string>
+    <string name="button_japanese">日本語</string>
+</resources>
