@@ -18,7 +18,6 @@ val LocalAppLocale = compositionLocalOf { mutableStateOf(Locale.getDefault()) }
  */
 @Composable
 fun localizedStringResource(@StringRes resId: Int): String {
-    println("test_1")
     val context = LocalContext.current
     val currentLocale by LocalAppLocale.current
 
@@ -36,7 +35,6 @@ fun localizedStringResource(@StringRes resId: Int): String {
 @Composable
 fun AppLocaleProvider(content: @Composable () -> Unit) {
     val context = LocalContext.current
-    println("test_2")
     // 앱 시작 시 저장된 언어 불러오기
     val localeState = remember {
         mutableStateOf(LocalizationManager.getCurrentLocale(context))

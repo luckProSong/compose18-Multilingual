@@ -34,7 +34,8 @@ object LocalizationManager {
      * @return 저장된 언어 코드 또는 기본 언어 코드 ("ko")
      */
     fun getSavedLanguageCode(context: Context): String {
-        return getSharedPreferences(context).getString(LANGUAGE_CODE_KEY, DEFAULT_LANGUAGE) ?: DEFAULT_LANGUAGE
+        return getSharedPreferences(context).getString(LANGUAGE_CODE_KEY, DEFAULT_LANGUAGE)
+            ?: DEFAULT_LANGUAGE
     }
 
     /**

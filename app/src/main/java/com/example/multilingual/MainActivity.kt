@@ -57,19 +57,19 @@ fun LanguageSwitcherScreen() {
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Button(onClick = {
-                LocalizationManager.saveLanguageCode(context,"ko")
+                LocalizationManager.saveLanguageCode(context, "ko")
                 currentLocaleState.value = Locale.forLanguageTag("ko")
             }) {
                 Text(text = localizedStringResource(R.string.button_korean))
             }
             Button(onClick = {
-                LocalizationManager.saveLanguageCode(context,"en")
+                LocalizationManager.saveLanguageCode(context, "en")
                 currentLocaleState.value = Locale.forLanguageTag("en")
             }) {
                 Text(text = localizedStringResource(R.string.button_english))
             }
             Button(onClick = {
-                LocalizationManager.saveLanguageCode(context,"ja")
+                LocalizationManager.saveLanguageCode(context, "ja")
                 currentLocaleState.value = Locale.forLanguageTag("ja")
             }) {
                 Text(text = localizedStringResource(R.string.button_japanese))
